@@ -36,7 +36,7 @@ local classRoleIcons = { --FIXME should move that somewhere else
         [4] = '/esoui/art/icons/ability_warden_008.dds', --Healer
     },
     [5] = { --Necromancer
-        [0] = '/esoui/art/icons/class/gamepad/gp_class_necromancer.ddss', --None
+        [0] = '/esoui/art/icons/class/gamepad/gp_class_necromancer.dds', --None
         [1] = '/esoui/art/icons/ability_necromancer_001.dds', --Damage Dealer
         [2] = '/esoui/art/icons/ability_necromancer_008_b.dds', --Tank
         [4] = '/esoui/art/icons/ability_necromancer_013.dds', --Healer'
